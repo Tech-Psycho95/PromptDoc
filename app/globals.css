@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-slate-200 dark:border-slate-800;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-[#f8fafc] font-sans text-slate-900 antialiased transition-colors duration-300 dark:bg-[#080d18] dark:text-slate-50;
+  }
+
+  ::selection {
+    @apply bg-blue-200 text-blue-950 dark:bg-blue-500/40 dark:text-white;
+  }
+}
+
+@layer utilities {
+  .card-surface {
+    @apply rounded-3xl border border-white/70 bg-white/90 shadow-card backdrop-blur-sm dark:border-slate-700/70 dark:bg-slate-900/80;
+  }
+
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-blue-500/20 focus-visible:ring-offset-2 focus-visible:ring-offset-[#f8fafc] dark:focus-visible:ring-offset-[#080d18];
+  }
+}
