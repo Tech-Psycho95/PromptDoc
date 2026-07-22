@@ -1,3 +1,5 @@
+<img src="https://github.com/Tech-Psycho95/PromptDoc/blob/master/assets/prompt-doctor%20-%20image.png" width="1000"/>
+
 # Prompt Doctor
 
 Prompt Doctor is a clean, responsive Next.js app that transforms a rough idea into a structured, high-quality AI prompt. It returns an optimized prompt, a concise explanation of what improved, and three follow-up questions that help refine the result even more.
@@ -10,6 +12,8 @@ Prompt Doctor is a clean, responsive Next.js app that transforms a rough idea in
 - Copy-to-clipboard action with toast feedback
 - Character counter, example prompts, and `Ctrl + Enter` / `Cmd + Enter` submission
 - Clear API and UI error handling
+
+<img src="https://github.com/Tech-Psycho95/PromptDoc/blob/master/assets/JrHwDFb0Gu9gaRCxDyj5fXFVRrEhd08LLjUMwKqPiBYHcwTPpUiQdb81d6ItmsX1EQPyBJHlmss2WvvoNIZ2mgj9nq3A0X8yy3vU-7QyE_zo19eklIjVn_iwTRiibooC3feOK79MY4pRUEaFTxbZGdNY4jUJKmTyFd22C43PIxeQV5D8FTUxJGnQzjA8bhCB.jpg" width="1000"/>
 
 ## Tech stack
 
