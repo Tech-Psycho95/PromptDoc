@@ -21,6 +21,7 @@ Prompt Doctor is a clean, responsive Next.js app that transforms a rough idea in
 - Tailwind CSS
 - OpenAI Responses API (direct server-side request)
 - Framer Motion and Lucide icons
+- Codex
 
 ## Run locally
 
